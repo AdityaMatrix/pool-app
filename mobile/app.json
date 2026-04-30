@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "LNMIIT Carpool",
+    "slug": "lnmiit-carpool",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "jsEngine": "hermes",
+    "statusBarStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "statusBarStyle": "light",
+      "bundleIdentifier": "tripIt",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.piyushagarwal_55.lnmiitcarpool"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-web-browser",
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "6c73d7b3-033c-47cf-8b51-3e7baf48397b"
+      }
+    },
+    "runtimeVersion": "1.0.0",
+    "owner": "amrendravs11082004",
+    "updates": {
+      "url": "https://u.expo.dev/6c73d7b3-033c-47cf-8b51-3e7baf48397b"
+    }
+  }
+}
